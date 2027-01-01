@@ -1,5 +1,43 @@
 # Changelog
 
+## [0.92.0](https://github.com/trycua/cua/compare/cua-driver-rs-v0.91.1...cua-driver-rs-v0.92.0) (2027-01-01)
+
+
+### Features
+
+* **cua-driver:** show what the agent does on a dark satin cursor ([#11663](https://github.com/trycua/cua/issues/11663)) ([20ac79d](https://github.com/trycua/cua/commit/20ac79dc7c832fbacb397d02ca45ca25022778f2))
+
+
+### Bug Fixes
+
+* **cua-driver-core:** compute screenshot_frame width from rounded edges ([#11731](https://github.com/trycua/cua/issues/11731)) ([7d841d6](https://github.com/trycua/cua/commit/7d841d6d77fd29e86b03c0f65114e67b0443448f))
+* **cua-driver-core:** parse automation id only from trailing attribute block ([#11721](https://github.com/trycua/cua/issues/11721)) ([5276534](https://github.com/trycua/cua/commit/5276534b6ca75558da3ff0841af5c90228f962a6))
+* **cua-driver-core:** prevent division-by-zero panic in DragPath::pause on 64-bit systems ([#11712](https://github.com/trycua/cua/issues/11712)) ([228640c](https://github.com/trycua/cua/commit/228640cd88427656faa98d470ee879ab74cea4f8))
+* **cua-driver-core:** prevent skip_label from producing "+10.0 s" ([#11748](https://github.com/trycua/cua/issues/11748)) ([1d66715](https://github.com/trycua/cua/commit/1d66715bc04d12d43e541844b3dd4ac790ec8ea4))
+* **cua-driver-core:** split Windows launch paths whose arguments contain '!' ([#11750](https://github.com/trycua/cua/issues/11750)) ([f66d37a](https://github.com/trycua/cua/commit/f66d37a22a281b0983a810f743167bf89c6bb437))
+* **cua-driver-core:** stop confirming a different large number on read-back ([#11755](https://github.com/trycua/cua/issues/11755)) ([ca2e841](https://github.com/trycua/cua/commit/ca2e8415f00bd582c0574470f3276a1054f61817))
+* **cua-driver:** carry visible element indices structurally through query filtering ([#11694](https://github.com/trycua/cua/issues/11694)) ([b65b1ca](https://github.com/trycua/cua/commit/b65b1ca80b9f821edd5642941a0e174d070b535e))
+* **cua-driver:** do not panic on Linux app names in non-Latin scripts ([#11762](https://github.com/trycua/cua/issues/11762)) ([662a8f5](https://github.com/trycua/cua/commit/662a8f525a67f197a8f7182234b8a8611514446e))
+* **cua-driver:** filter Linux kernel threads from proc_fs::list_processes ([#11727](https://github.com/trycua/cua/issues/11727)) ([7cee748](https://github.com/trycua/cua/commit/7cee7483ebbc66c9628756cb4222b7b119c6cb84))
+* **cua-driver:** find expected text on any line of a multi-line element ([#11756](https://github.com/trycua/cua/issues/11756)) ([b114695](https://github.com/trycua/cua/commit/b1146959c9007874149ab05a6d89ae0298f54e05))
+* **cua-driver:** prevent zoom merging clicks that are far apart on screen ([#11683](https://github.com/trycua/cua/issues/11683)) ([d01eb15](https://github.com/trycua/cua/commit/d01eb15cf012b520b394f7fe765dd2c953995e86))
+* **cua-driver:** redact overlapping secrets completely in recordings ([#11764](https://github.com/trycua/cua/issues/11764)) ([6c77126](https://github.com/trycua/cua/commit/6c7712667d4a8ba5f3e36046c26cfa5fab4bc72e))
+* **cua-driver:** scrub inherited desktop identity env vars for Linux isolated browser launches ([#11704](https://github.com/trycua/cua/issues/11704)) ([32c68a8](https://github.com/trycua/cua/commit/32c68a8e7f2a028dc54b841e10743a04cef48759))
+* **cua-driver:** try every address a VNC server name resolves to ([#11758](https://github.com/trycua/cua/issues/11758)) ([99418cb](https://github.com/trycua/cua/commit/99418cb573689c5c325d0144c78025803c7e0ced))
+* **cua-driver:** use single-pass scanner in Redactions::scrub_str ([#11709](https://github.com/trycua/cua/issues/11709)) ([b6c8a6c](https://github.com/trycua/cua/commit/b6c8a6c65943aa4025991665c3d05f531a5f0dd5))
+* **cua-driver:** validate webkit_inspector_port before casting to u16 ([#11699](https://github.com/trycua/cua/issues/11699)) ([0ae541d](https://github.com/trycua/cua/commit/0ae541d540a34fac9f6563002e774b49780d2704))
+* **drag_path:** redistribute steps after slop lead instead of dropping them ([#11737](https://github.com/trycua/cua/issues/11737)) ([11546f8](https://github.com/trycua/cua/commit/11546f8a2e1692338daf9109f34a062580054adc))
+
+
+### Performance Improvements
+
+* **cua-driver:** eliminate redundant WindowServer scans and bound macOS background input checks ([#11701](https://github.com/trycua/cua/issues/11701)) ([238787e](https://github.com/trycua/cua/commit/238787e82b2e2293a1ff8380acf8aa8f5d2d5746))
+
+
+### Reverts
+
+* **cua-driver:** restore classic blue cursor overlay ([#11663](https://github.com/trycua/cua/issues/11663)) ([#11689](https://github.com/trycua/cua/issues/11689)) ([27ed56a](https://github.com/trycua/cua/commit/27ed56aef0476420bf1a99fbe6847dc1608fa18a))
+
 ## [0.91.1](https://github.com/trycua/cua/compare/cua-driver-rs-v0.91.0...cua-driver-rs-v0.91.1) (2026-12-31)
 
 
